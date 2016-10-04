@@ -1,3 +1,1 @@
-Ideas
-
 * integrate telehack.com
